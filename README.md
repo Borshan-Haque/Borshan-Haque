@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Borshan Haque
+# 👋 Hey, I'm Borshan Haque
 
 ### AI Engineer | GenAI | ML Systems | Backend
 
@@ -11,7 +11,8 @@ Currently focused on:
 - ⚙️ Production-grade AI APIs
 - 🧠 Machine Learning & MLOps
 - 💻 Data Structures & Algorithms
-- 🔬 Applied AI research
+- 🔬 Applied AI research (Biotech)
+- 📊 Learnig about Trading
 
 ---
 
