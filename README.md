@@ -83,5 +83,6 @@ Product & Data Science case study focused on reducing return rates.
 
 • Linkedin= https://www.linkedin.com/in/borshan-haque-4133b9328/ 
 • Email= borshanhaquework@gmail.com
-•Twitter= https://x.com/BorshanHaq66628
+•Twitter= [https://x.com/Borshan_Haque)](https://x.com/Borshan_Haque)
+
 
