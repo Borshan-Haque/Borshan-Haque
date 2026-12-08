@@ -2,7 +2,7 @@
 
 ### AI Engineer | GenAI | ML Systems | Backend | Founder
 
-I build intelligent systems that combine **machine learning, generative AI, and scalable backend infrastructure**.
+I build intelligent systems that combine **machine learning, generative AI, and scalable backend infrastructure**
 
 Currently focused on:
 - 🤖 Generative AI & LLM Applications
