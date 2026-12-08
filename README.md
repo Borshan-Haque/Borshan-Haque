@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Borshan Haque
+#  Hey, I'm Borshan Haque
 
 ### AI Engineer | GenAI | ML Systems | Backend | Founder
 
