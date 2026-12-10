@@ -1,6 +1,6 @@
 #  Hey, I'm Borshan Haque
 
-### AI Engineer | GenAI | ML Systems | Backend | Founder
+### AI Engineer | GenAI | ML Systems | Backend | Founder NEXLOOM
 
 I build intelligent systems that combine **machine learning, generative AI, and scalable backend infrastructure**
 
