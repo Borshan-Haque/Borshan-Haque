@@ -14,7 +14,7 @@ Currently focused on:
 - 📊 Learning Trading & Financial Markets
 - 🚀 Building technology-driven businesses
 
----
+--
 
 ## 🚀 What I'm Building
 
